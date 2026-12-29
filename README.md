@@ -39,6 +39,21 @@ Scaling entanglement up to 3 qubits on **IQM Garnet**:
 
 ---
 
+### 3. 2-Qubit Grover's Search Algorithm (IQM Garnet)
+Searching for the marked state **`|11⟩`** in a single oracle + diffusion iteration on **IQM Garnet** (100 shots):
+
+| State | Ideal Simulator | IQM Garnet (Real QPU) |
+| :--- | :---: | :---: |
+| **`11`** *(target)* | 100 | 95 |
+| **`01`** *(noise)* | 0 | 4 |
+| **`10`** *(noise)* | 0 | 1 |
+| **`00`** *(noise)* | 0 | 0 |
+| **Success Rate** | **100%** | **95%** |
+
+*Even with a deeper circuit, real hardware found the target state **`|11⟩`** **95% of the time** with zero drift into `00`.*
+
+---
+
 ## 🛠️ Tech Stack & Setup
 - **Hardware:** IQM Garnet (20-qubit superconducting QPU via IQM Resonance)
 - **Framework:** Python 3, Qiskit (`qiskit`, `qiskit-aer`), `iqm-client[qiskit]`
